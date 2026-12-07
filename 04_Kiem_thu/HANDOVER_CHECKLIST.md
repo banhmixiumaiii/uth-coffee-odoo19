@@ -2,7 +2,9 @@
 
 ## Đã thực hiện
 
-- [x] Sao lưu database, filestore và mã nguồn. Khôi phục QA và lưu SHA-256.
+- [x] MAIN database and filestore packaged as Odoo ZIP; SHA-256 and archive integrity recorded in `07_Database_Backup/BACKUP_INFO.md`.
+- [ ] QA database and filestore ZIP: pending QA data_dir/filestore access; see `07_Database_Backup/BACKUP_INFO.md`.
+- [ ] Isolated restore verification: not run; requires a new isolated environment and separate confirmation.
 - [x] Chạy QA trên loopback, tắt cron, SMTP và cổng thanh toán bên ngoài.
 - [x] Đối chiếu phiên #10 và đơn #25–#27 trên database chính.
 - [x] Kiểm tra RPC của quản lý và tải đơn Self Order bằng tài khoản nhân viên QA.
